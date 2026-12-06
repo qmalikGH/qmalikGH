@@ -22,5 +22,5 @@ path: data modeling → pipelines → BI → LLM-powered apps.
 
 - **Languages** · TypeScript · Python · SQL
 - **Data & BI** · SQL · Power BI / DAX · IBCS · 
-- **AI** · Anthropic Claude API (tool use) · Claude Code · LangChain · RAG / Text-to-SQL · local LLMs (Ollama)
+- **AI** · Claude · Copilot · ChatGPT · local LLMs like Ollama
 
