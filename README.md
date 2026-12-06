@@ -3,10 +3,6 @@
 **Data & AI** — I build tools that turn raw data into clear, useful decisions,
 with LLMs increasingly doing the heavy lifting. Comfortable across the whole
 path: data modeling → pipelines → BI → LLM-powered apps.
-
-- 🔭 Currently building **[Ares](https://github.com/qmalikGH/project-ares)** — an AI training coach that turns Garmin data into day-by-day coaching
-- 🌱 Just started **[barrel-to-pump](https://github.com/qmalikGH/barrel-to-pump)** — crude-oil trade routes, pump prices and a price forecast on a world map (planning stage)
-- 🎯 Open to **Data** and **AI** roles
 - 📫 Reach me at **quentinmalik.career@gmail.com**
 
 ---
